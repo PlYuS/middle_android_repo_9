@@ -30,6 +30,6 @@ class LoginViewModel : ViewModel() {
     }
 
     private fun isEmailValid(email: String): Boolean {
-        return Regex("^[A-Za-z0-9+_.-]+@[A-Za-z0-9.-]+$").matches(email)
+        return Regex("[a-zA-Z0-9._-]+@[a-zA-Z0-9._-]+\\.[a-zA-Z0-9_-]+").matches(email)
     }
 }
